@@ -102,7 +102,7 @@ This allows for decentralized communication, greater user privacy, and no centra
 <H2>Distribution of the Work</H2>
 
 <ul>
-  <li><strong>Constantin Kolomiiets (Kostia)</strong> – FXML and Connector files (handling user interactions and connecting frontend to backend), TicTacToe integration, event handling</li>
+  <li><strong>Constantin Kolomiiets (Kostia)</strong> – FXML and Connector files (handling user interactions and connecting frontend to backend), TicTacToe integration</li>
   <li><strong>Anton Kalašnikov</strong> – Event handling, Messaging API, Internal module interactions</li>
 </ul>
 
