@@ -96,7 +96,7 @@ This allows for decentralized communication, greater user privacy, and no centra
   <li><strong>Language:</strong> Java</li>
   <li><strong>UI:</strong> JavaFX with FXML</li>
   <li><strong>Networking:</strong> Java Sockets (TCP/UDP)</li>
-  <li><strong>Modules:</strong> Json-Parser (not added yet), Encryption (not added), Sockets library</li>
+  <li><strong>Modules:</strong> Json-Parser, Sockets library</li>
 </ul>
 
 <H2>Distribution of the Work</H2>
